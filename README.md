@@ -111,6 +111,10 @@ The plugin automatically detects which framework(s) your project uses:
 |---------|---------|
 | `/codereview` | Three-stage review: spec compliance, framework conventions, code quality |
 
+## Acknowledgments
+
+This plugin is derived from [superpowers-rails](https://github.com/kaospr/superpowers) by [Jesse Vincent](https://github.com/obra). The core workflow skills (brainstorming, TDD, debugging, planning, code review, etc.), hook infrastructure, and multi-platform plugin architecture are his work. The Python convention skills, framework auto-detection, and framework-specific reviewer agents are original additions.
+
 ## License
 
 MIT - See [LICENSE](LICENSE).
