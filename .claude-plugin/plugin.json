@@ -1,0 +1,13 @@
+{
+  "name": "superpowers",
+  "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and Python convention skills for Django, FastAPI, and Flask",
+  "version": "5.1.0-python",
+  "author": {
+    "name": "Jesse Vincent",
+    "email": "jesse@fsck.com"
+  },
+  "homepage": "https://github.com/kaospr/superpowers-python",
+  "repository": "https://github.com/kaospr/superpowers-python",
+  "license": "MIT",
+  "keywords": ["skills", "tdd", "debugging", "collaboration", "best-practices", "workflows", "python", "django", "fastapi", "flask"]
+}

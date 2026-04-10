@@ -1,0 +1,6 @@
+{
+  "name": "superpowers",
+  "description": "Core skills library: TDD, debugging, collaboration patterns, and Python convention skills",
+  "version": "5.1.0-python",
+  "contextFileName": "GEMINI.md"
+}
